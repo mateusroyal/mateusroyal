@@ -1,42 +1,58 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:C0392B,100:111111&height=220&section=header&text=Mateus%20Royal&fontColor=ffffff&fontSize=56&animation=fadeIn)
+![banner](https://capsule-render.vercel.app/api?type=rect&color=F4E4BC&height=170&section=header&text=MATEUS%20ROYAL&fontColor=1A1A1A&fontSize=72&font=Bangers&stroke=1A1A1A&strokeWidth=3&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=26&pause=1000&color=E74C3C&center=true&vCenter=true&width=640&lines=Código+limpo+e+sem+frescura;Planejamento+de+materiais+sem+dor+de+cabeça;Automação+com+IA+no+dia+a+dia)](https://git.io/typing-svg)
+![line](https://capsule-render.vercel.app/api?type=rect&color=B22222&height=10&section=header)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bangers&size=34&pause=1200&color=B22222&center=true&vCenter=true&width=700&lines=PLANEJAMENTO+DE+MATERIAIS;AUTOMAÇÃO+COM+IA;FERRAMENTAS+PARA+O+DIA+A+DIA)](https://git.io/typing-svg)
+
+✚ ✚ ✚
 
 </div>
 
 ---
 
-### 👋 Sobre mim
+<div align="center">
+
+### ⚓ SOBRE ⚓
+
+</div>
 
 - Desenvolvo ferramentas de planejamento de materiais e produtividade
 - Estudando **hiperautomação com IA**
 - Sempre aberto a colaborar em projetos open source
 
-### 🛠️ Stack
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+### ⚓ STACK ⚓
 
-### 📊 Stats
+![Python](https://img.shields.io/badge/PYTHON-1A1A1A?style=for-the-badge&logo=python&logoColor=F4E4BC)
+![C++](https://img.shields.io/badge/C++-B22222?style=for-the-badge&logo=cplusplus&logoColor=F4E4BC)
+![Git](https://img.shields.io/badge/GIT-2E6B3A?style=for-the-badge&logo=git&logoColor=F4E4BC)
+![Windows](https://img.shields.io/badge/WINDOWS-E8B923?style=for-the-badge&logo=windows&logoColor=1A1A1A)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mateusroyal&show_icons=true&theme=dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateusroyal&layout=compact&theme=dark&hide_border=true" />
-</p>
+<br>
 
-### 📫 Contato
+### ⚓ STATS ⚓
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E74C3C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-d-112237221/)
-[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateusroyal182@gmail.com)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mateusroyal&show_icons=true&theme=dark&hide_border=true&title_color=E8B923&icon_color=B22222&text_color=F4E4BC&bg_color=1A1A1A" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateusroyal&layout=compact&theme=dark&hide_border=true&title_color=E8B923&text_color=F4E4BC&bg_color=1A1A1A" />
+
+<br>
+
+### ⚓ CONTATO ⚓
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-B22222?style=for-the-badge&logo=linkedin&logoColor=F4E4BC)](https://www.linkedin.com/in/mateus-d-112237221/)
+[![Email](https://img.shields.io/badge/EMAIL-2E6B3A?style=for-the-badge&logo=gmail&logoColor=F4E4BC)](mailto:mateusroyal182@gmail.com)
+
+</div>
 
 ---
 
 <div align="center">
 
-**Ligado no volume máximo 🤘**
+✚ **FEITO À MÃO, UM PASSO DE CADA VEZ** ✚
+
+![line](https://capsule-render.vercel.app/api?type=rect&color=1A1A1A&height=8&section=footer)
 
 </div>
